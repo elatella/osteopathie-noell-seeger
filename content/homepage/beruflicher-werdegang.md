@@ -19,4 +19,4 @@ OSTEOPATHIE AUSBILDUNG
 DAOM Münster
 Kurs-Assistenzen in Osteop. Kursen
 
-HP Ausbildung, naturopath Seeheim
+HP Ausbildung abgeschlossen, naturopath Seeheim

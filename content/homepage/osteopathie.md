@@ -1,5 +1,5 @@
 ---
-title: "Osteopathie<br>Frankfurt Sachsenhausen"
+title: "Osteopathie<br>Ober Ramstadt"
 weight: 1
 ---
 

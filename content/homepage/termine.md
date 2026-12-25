@@ -11,6 +11,8 @@ Per Mail angelikanoellseeger@gmail.com
 
 ##### Wegbeschreibung
 
-Dreieichstrasse 42, 60594 Frankfurt am Main, Sachsenhausen
+Berliner Strasse 41, 64372 Ober Ramstadt
 
-[Auf Google Maps anzeigen](https://www.google.com/maps/search/?api=1&query=Dreieichstra%C3%9Fe%2042%2C%2060594%20Frankfurt%20am%20Main)
+In [Praxis Hennebeul](https://www.schmerzphysio-hennebeul.de/)
+
+[Auf Google Maps anzeigen](https://maps.app.goo.gl/naboTu5HEreCpiWd7)
