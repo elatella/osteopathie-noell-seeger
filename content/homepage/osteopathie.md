@@ -1,5 +1,6 @@
 ---
 title: "Osteopathie<br>Ober-Ramstadt"
+navigation_menu_title: "Osteopathie"
 weight: 1
 ---
 

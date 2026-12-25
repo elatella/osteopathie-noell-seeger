@@ -14,4 +14,4 @@ Run `hugo`
 
 ## Local Development
 
-Run `hugo server -w` for a hot-reloading development server
+Run `hugo server` for a hot-reloading development server
