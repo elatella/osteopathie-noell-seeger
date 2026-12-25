@@ -15,8 +15,8 @@ Fachlehrerin / Instruktorin für PNF an verschiedenen Schulen und Weiterbildungs
 
 25 Jahre eigene Physiotherapie Praxis
 
-OSTEOPATHIE AUSBILDUNG
-DAOM Münster
+OSTEOPATHIE AUSBILDUNG\
+DAOM Münster\
 Kurs-Assistenzen in Osteop. Kursen
 
 HP Ausbildung abgeschlossen, naturopath Seeheim

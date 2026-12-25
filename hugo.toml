@@ -2,7 +2,7 @@ title = "Osteopathie Nöll-Seeger"
 baseURL = "https://osteopathie-noell-seeger.de/"
 defaultContentLanguage = "de"
 theme = "hugo-scroll"
-disableKinds = ["section", "taxonomy", "term", "RSS", "robotsTXT"]
+disableKinds = ["section", "taxonomy", "term", "RSS"]
 
 [params]
   description = "Angelika Nöll-Seeger - Osteopathin, Physiotherapeutin und Heilpraktikerin"
@@ -10,3 +10,7 @@ disableKinds = ["section", "taxonomy", "term", "RSS", "robotsTXT"]
   favicon = "images/logo.webp"
   images = ["images/logo.webp"]
   hidedesignbyline = true
+
+[params.footer]
+  showFooterLinks = false
+  showContactIcons = false
