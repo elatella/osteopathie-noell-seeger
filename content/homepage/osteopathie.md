@@ -4,10 +4,10 @@ navigation_menu_title: "Osteopathie"
 weight: 1
 ---
 
-![Logo](images/logo.webp)
+![Logo der Praxis: zwei Hände umschließen einen Kreis mit farbigen Strahlen](images/logo.webp)
 
 Alles Leben ist Bewegung. Dort, wo keine Bewegung ist, beginnt Krankheit. (A. T. Still)
 
-Osteopathie ist die hohe Kunst der manuellen Medizin. Von A.T. Still im 19. Jh. in den USA begründet, bildet sie eine eigenständige Form der Medizin. Ihre Prinzipien basieren auf Erkenntnissen naturwissenschaftlicher Grundlagenforschung in den Bereichen der Anatomie und Neuro-Physiologie.
+Osteopathie ist die hohe Kunst der manuellen Medizin. Von A.T. Still im 19. Jh. in den USA begründet, bildet sie eine eigenständige Form der Medizin. Ihre Prinzipien basieren auf Erkenntnissen naturwissenschaftlicher Grundlagenforschung in den Bereichen der Anatomie und Neurophysiologie.
 
 Osteopathie geht den Ursachen von Beschwerden auf den Grund und verfolgt eine ganzheitliche Sichtweise in Diagnostik und Therapie. Die Hände, geschult über Jahre, erspüren Spannungen, Blockaden und Dysfunktionen im ganzen Körper und regen die Selbstheilungskräfte mit weichen Techniken an. So kann der Körper wieder in sein natürliches Gleichgewicht finden.

@@ -5,9 +5,9 @@ theme = "hugo-scroll"
 disableKinds = ["section", "taxonomy", "term", "RSS"]
 
 [params]
-  description = "Angelika Nöll-Seeger - Osteopathin, Physiotherapeutin und Heilpraktikerin"
+  description = "Angelika Nöll-Seeger - Osteopathin, Physiotherapeutin und Heilpraktikerin in Ober-Ramstadt"
   copyright = "© Angelika Nöll-Seeger"
-  favicon = "images/logo.webp"
+  favicon = "images/favicon.png"
   images = ["images/logo.webp"]
   hidedesignbyline = true
 

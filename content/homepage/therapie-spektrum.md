@@ -1,5 +1,5 @@
 ---
-title: "Therapie Spektrum"
+title: "Therapiespektrum"
 weight: 2
 ---
 

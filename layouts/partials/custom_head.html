@@ -5,3 +5,25 @@
     --sticky-menu-text-color: #e1b957;
   }
 </style>
+{{- if .IsHome }}
+{{- $data := dict
+  "@context" "https://schema.org"
+  "@type" "MedicalBusiness"
+  "name" site.Title
+  "description" site.Params.description
+  "url" site.Home.Permalink
+  "telephone" "+4915204501524"
+  "email" "angelikanoellseeger@gmail.com"
+  "address" (dict
+    "@type" "PostalAddress"
+    "streetAddress" "Berliner Straße 41"
+    "postalCode" "64372"
+    "addressLocality" "Ober-Ramstadt"
+    "addressCountry" "DE"
+  )
+}}
+{{- with resources.Get "images/logo.webp" }}
+{{- $data = merge $data (dict "image" .Permalink) }}
+{{- end }}
+<script type="application/ld+json">{{ $data | jsonify | safeJS }}</script>
+{{- end }}
