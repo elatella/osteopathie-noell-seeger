@@ -3,7 +3,7 @@ title: "Behandlungshonorare"
 weight: 3
 ---
 
-Dies ist eine Privatpraxis in der [Praxis Hennebeul](https://www.schmerzphysio-hennebeul.de/), Ober Ramstadt.
+Dies ist eine Privatpraxis in der [Praxis Hennebeul](https://www.schmerzphysio-hennebeul.de/), Ober-Ramstadt.
 
 Die Gebühren orientieren sich an der Heilpraktiker Gebührenordnung (GebüH).
 

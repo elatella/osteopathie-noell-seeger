@@ -11,7 +11,7 @@ Per Mail angelikanoellseeger@gmail.com
 
 ##### Wegbeschreibung
 
-Berliner Strasse 41, 64372 Ober Ramstadt
+Berliner Straße 41, 64372 Ober-Ramstadt
 
 In [Praxis Hennebeul](https://www.schmerzphysio-hennebeul.de/)
 

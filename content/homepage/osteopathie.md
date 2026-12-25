@@ -1,5 +1,5 @@
 ---
-title: "Osteopathie<br>Ober Ramstadt"
+title: "Osteopathie<br>Ober-Ramstadt"
 weight: 1
 ---
 

@@ -21,6 +21,6 @@ weight: 2
 
 **Autogenes Training**
 
-**Progr. Muskelentspannung (nach Jacobsen)**
+**Progr. Muskelentspannung (nach Jacobson)**
 
 **Ohrakupunkt-Massage**
