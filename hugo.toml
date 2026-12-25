@@ -14,7 +14,3 @@ disableKinds = ["section", "taxonomy", "term", "RSS", "robotsTXT"]
 
 [params.meta]
   keywords = "osteopathie physiotherapie heilpraktik angelika noell seeger frankfurt sachsenhausen"
-
-# This is required for the embedded Google map
-[markup.goldmark.renderer]
-unsafe = true
