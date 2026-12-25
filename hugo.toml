@@ -5,12 +5,8 @@ theme = "hugo-scroll"
 disableKinds = ["section", "taxonomy", "term", "RSS", "robotsTXT"]
 
 [params]
-  title = "Osteopathie Nöll-Seeger"
   description = "Angelika Nöll-Seeger - Osteopathin, Physiotherapeutin und Heilpraktikerin"
   copyright = "© Angelika Nöll-Seeger"
   favicon = "images/logo.webp"
   images = ["images/logo.webp"]
   hidedesignbyline = true
-
-[params.meta]
-  keywords = "osteopathie physiotherapie heilpraktik angelika noell seeger frankfurt sachsenhausen"

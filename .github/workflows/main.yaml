@@ -10,14 +10,10 @@ jobs:
     name: Lint
     runs-on: ubuntu-latest
     steps:
-      - name: Set up Node.js
-        uses: actions/setup-node@v7
       - name: Checkout repo
         uses: actions/checkout@v7
-      - name: Install Prettier
-        run: sudo npm install --global prettier
       - name: Lint
-        run: prettier --check content
+        run: npx --yes prettier --check content
 
   build:
     name: Build
